@@ -1,0 +1,25 @@
+COMANDOS DO PROJETO
+
+Ativar o ambiente virtual:
+source .venv/bin/activate
+
+Inicializar o banco:
+python app.py --db data/observatorio.db init-db
+
+Adicionar dados de exemplo:
+python app.py --db data/observatorio.db seed examples/demandas_exemplo.json
+
+Listar registros:
+python app.py --db data/observatorio.db list
+
+Ver indicadores:
+python app.py --db data/observatorio.db metrics
+
+Gerar relatorio:
+python app.py --db data/observatorio.db report --output artifacts/relatorio.json
+
+Abrir a interface web:
+python app.py --db data/observatorio.db web --host 127.0.0.1 --port 8008
+
+Rodar os testes:
+python -m pytest tests

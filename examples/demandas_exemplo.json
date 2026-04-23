@@ -1,0 +1,36 @@
+[
+  {
+    "titulo": "Mapeamento de pontos de descarte irregular",
+    "descricao": "Registro de locais com descarte irregular de residuos no entorno da escola parceira.",
+    "categoria": "meio_ambiente",
+    "bairro": "Centro",
+    "publico_afetado": "Moradores, estudantes e comerciantes",
+    "impacto": 5,
+    "urgencia": 4,
+    "viabilidade": 4,
+    "evidencias": ["foto_01.jpg", "ata_reuniao_abril.pdf"]
+  },
+  {
+    "titulo": "Baixa iluminacao em rota escolar",
+    "descricao": "Trecho de acesso a escola com iluminacao insuficiente no periodo noturno.",
+    "categoria": "infraestrutura",
+    "bairro": "Nova Esperanca",
+    "publico_afetado": "Estudantes e familias",
+    "impacto": 5,
+    "urgencia": 5,
+    "viabilidade": 3,
+    "evidencias": ["formulario_moradores.csv"]
+  },
+  {
+    "titulo": "Necessidade de oficinas de letramento digital",
+    "descricao": "Grupo comunitario solicitou formacao basica em seguranca digital e uso de ferramentas online.",
+    "categoria": "educacao",
+    "bairro": "Jardim Uniao",
+    "publico_afetado": "Adultos e idosos",
+    "impacto": 4,
+    "urgencia": 3,
+    "viabilidade": 5,
+    "evidencias": ["lista_presenca_reuniao.pdf"]
+  }
+]
+

@@ -1,0 +1,58 @@
+{
+  "resumo": {
+    "total_demandas": 3,
+    "por_status": {
+      "nova": 3
+    },
+    "por_categoria": {
+      "meio_ambiente": 1,
+      "infraestrutura": 1,
+      "educacao": 1
+    },
+    "por_bairro": {
+      "Centro": 1,
+      "Nova Esperanca": 1,
+      "Jardim Uniao": 1
+    },
+    "faixas_prioridade": {
+      "critica": 2,
+      "alta": 1
+    },
+    "media_prioridade": 4.3
+  },
+  "demandas": [
+    {
+      "id": 1,
+      "titulo": "Mapeamento de pontos de descarte irregular",
+      "categoria": "meio_ambiente",
+      "bairro": "Centro",
+      "status": "nova",
+      "prioridade": {
+        "value": 4.45,
+        "band": "critica"
+      }
+    },
+    {
+      "id": 2,
+      "titulo": "Baixa iluminacao em rota escolar",
+      "categoria": "infraestrutura",
+      "bairro": "Nova Esperanca",
+      "status": "nova",
+      "prioridade": {
+        "value": 4.7,
+        "band": "critica"
+      }
+    },
+    {
+      "id": 3,
+      "titulo": "Necessidade de oficinas de letramento digital",
+      "categoria": "educacao",
+      "bairro": "Jardim Uniao",
+      "status": "nova",
+      "prioridade": {
+        "value": 3.75,
+        "band": "alta"
+      }
+    }
+  ]
+}

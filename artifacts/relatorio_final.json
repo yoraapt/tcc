@@ -1,0 +1,11 @@
+{
+  "resumo": {
+    "total_demandas": 0,
+    "por_status": {},
+    "por_categoria": {},
+    "por_bairro": {},
+    "faixas_prioridade": {},
+    "media_prioridade": 0.0
+  },
+  "demandas": []
+}
