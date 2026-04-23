@@ -94,3 +94,4 @@ Os materiais em `docs/` foram preparados para acelerar a escrita do trabalho:
 - detalhamento tecnico da solucao;
 - criterios de avaliacao e indicadores.
 # 123
+# 123
