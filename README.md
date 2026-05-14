@@ -49,7 +49,7 @@ observatorio report --output artifacts/relatorio.json
 Sem depender de frameworks externos, o projeto inclui uma interface web local em Python puro:
 
 ```bash
-cd /home/youra/projeto_python
+cd /##/##/projeto_python
 source .venv/bin/activate
 python app.py --db data/observatorio.db web --host 127.0.0.1 --port 8000
 ```
